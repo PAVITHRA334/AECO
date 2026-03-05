@@ -1,0 +1,5 @@
+AECO ENGINE PROTOTYPE REPORT - 2026-03-05
+=============================================
+AI GOLDEN CONFIG: Temp 34.0C, Speed 138RPM
+USER SIMULATION: Hardness 111.32, Energy 24.07kW
+CARBON SAVINGS: -0.83 kg CO2 per batch
